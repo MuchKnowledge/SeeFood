@@ -1,0 +1,4 @@
+<resources>
+    <!-- Compose draws the whole UI, so the XML theme only needs to hide the old ActionBar. -->
+    <style name="Theme.SeeFood" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
